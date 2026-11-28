@@ -1,0 +1,19 @@
+# 构建产物
+dist/
+*.exe
+
+# 运行时数据（含个人游戏列表与封面）
+launcher-data.json
+launcher.log
+covers/
+icons/
+
+# 开发临时文件
+_*.png
+_*.js
+_*.txt
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
