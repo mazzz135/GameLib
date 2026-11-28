@@ -2,6 +2,8 @@
 
 > 本地单机游戏库管理器 —— 把散落在硬盘各处的游戏收进一个界面，拖进来、双击启动。
 > A local-only game library manager for Windows: drag games in, launch them with one click.
+>
+> 📖 图文说明：[游戏库 GameLib：把散落在硬盘里的单机游戏收进一个界面](https://mazzz.cc/archives/40/)
 
 ![界面截图](docs/screenshot.png)
 
@@ -118,3 +120,8 @@ GOFLAGS=-mod=vendor go test ./...
 ## 许可证
 
 [MIT](LICENSE)
+
+## 相关链接
+
+- **图文使用说明**：[游戏库 GameLib：把散落在硬盘里的单机游戏收进一个界面](https://mazzz.cc/archives/40/)
+- **同作者其他工具**：[GameIME](https://github.com/mazzz135/GameIME) —— 进游戏自动切英文，切出来自动回中文
